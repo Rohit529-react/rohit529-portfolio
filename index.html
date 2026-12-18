@@ -3,82 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Rohit's developer portfolio featuring AI, machine learning, and web application projects.">
-  <title>Rohit | Developer Portfolio</title>
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Rohit Bedi — frontend developer and UI/UX designer building thoughtful digital experiences.">
+  <title>Rohit Bedi | Developer &amp; UI/UX Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">R</span><span>Rohit<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="https://github.com/Rohit529-react" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
+  <header class="site-header">
+    <a class="wordmark" href="#home"><span class="logo">R</span><span>rohit<span class="purple">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="nav-button" href="#contact">Let’s talk <span>↗</span></a></nav>
   </header>
+
   <main>
-    <section class="hero wrap" id="home">
+    <section class="hero page-width" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> DEVELOPER PORTFOLIO</p>
-        <h1>Building useful things<br>with <span class="gradient-text">code &amp; AI.</span></h1>
-        <p class="hero-lede">Hi, I’m Rohit. I create practical web apps, AI-powered tools, and services that turn real problems into simple experiences.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="https://github.com/Rohit529-react" target="_blank" rel="noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="skill-row" aria-label="Technologies"><span>Python</span><span>FastAPI</span><span>React</span><span>Machine Learning</span></div>
+        <div class="availability"><i></i> OPEN TO INTERNSHIPS &amp; OPPORTUNITIES</div>
+        <p class="eyebrow">HELLO, I'M ROHIT BEDI</p>
+        <h1>I build thoughtful<br><span>digital experiences.</span></h1>
+        <p class="intro">Frontend Developer &amp; UI/UX Designer focused on creating clean, intuitive and responsive web experiences—with a growing interest in AI-powered products.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span>↗</span></a><a class="button secondary" href="#contact">Get in touch <span>✉</span></a></div>
+        <div class="meta-line"><span><b>Based in</b> Punjab, India</span><span><b>Currently</b> Final-year diploma student</span></div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="orb-core"><span>R</span></div>
-        <div class="float-card card-code"><span class="tiny-icon">&lt;/&gt;</span><span>Building<br><b>AI + Web</b></span></div>
-        <div class="float-card card-spark"><span>✦</span> Ideas into apps</div>
-        <div class="hero-caption">Curious mind <span>·</span> continuous builder</div>
+      <div class="hero-visual" aria-label="Rohit, design-minded developer">
+        <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+        <div class="profile-card"><div class="card-label">ROHIT / DEVELOPER</div><div class="profile-mark">R</div><h2>Design-minded<br>developer<span>.</span></h2><p>Turning ideas into useful interfaces.</p><div class="mini-tags"><span>FRONTEND</span><span>UI / UX</span><span>AI</span></div></div>
+        <div class="float-pill pill-code"><span>&lt;/&gt;</span> React developer</div><div class="float-pill pill-design"><span>◉</span> UI / UX</div>
       </div>
     </section>
-    <section class="section wrap" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects that solve problems.</h2></div><p class="section-note">A few things I’ve been building lately.</p></div>
+
+    <div class="ticker"><span>WHAT I BRING</span><b>Clean interfaces</b><i>✳</i><b>Responsive layouts</b><i>✳</i><b>Problem solving</b><i>✳</i><b>Curiosity for AI</b></div>
+
+    <section class="about section page-width" id="about">
+      <div class="section-label">01 / ABOUT ME</div><h2>Curious by nature.<br><span>Focused on craft.</span></h2>
+      <div class="about-text"><p>I'm Rohit, a final-year diploma student at GNE with an interest in frontend development and UI/UX design. I enjoy turning ideas into clear, accessible and responsive interfaces.</p><p>Alongside frontend work, I'm exploring Python and AI concepts through practical projects. I'm looking forward to learning with a team, contributing to real products and growing as a developer.</p><div class="education"><span class="edu-icon">✦</span><div><b>Diploma — Final Year</b><small>GNE · Punjab, India</small></div><span class="in-progress">IN PROGRESS</span></div></div>
+    </section>
+
+    <section class="skills section page-width" id="skills">
+      <div class="section-label">02 / MY TOOLKIT</div><div class="section-title-row"><h2>Skills I work with<span>.</span></h2><p>A growing toolkit for designing and building useful digital products.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">&lt;/&gt;</span><small>01</small><h3>Frontend development</h3><div class="chips"><span>React</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Responsive design</span></div></article>
+        <article class="skill-card"><span class="skill-icon">◉</span><small>02</small><h3>UI / UX design</h3><div class="chips"><span>Wireframing</span><span>User flows</span><span>Visual design</span><span>Prototyping</span><span>Usability thinking</span></div></article>
+        <article class="skill-card"><span class="skill-icon">✧</span><small>03</small><h3>AI &amp; programming</h3><div class="chips"><span>Python</span><span>Machine learning concepts</span><span>NLP fundamentals</span><span>API integration</span></div></article>
+      </div>
+    </section>
+
+    <section class="projects section page-width" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div><div class="section-title-row"><h2>Projects with purpose<span>.</span></h2><p>A selection of projects exploring frontend experiences, AI and practical problem-solving.</p></div>
       <div class="project-grid">
-        <article class="project-card featured">
-          <div class="project-top"><span class="project-icon icon-purple">✦</span><span class="project-type">AI · CUSTOMER SUPPORT</span></div>
-          <h3>Nexus Support Workspace</h3><p>A support dashboard with document-grounded answers, a knowledge base, conversation inbox, and analytics.</p>
-          <div class="tag-row"><span>React</span><span>FastAPI</span><span>RAG</span></div>
-          <div class="project-links"><a href="https://nexus-support-chatbot-1.onrender.com" target="_blank" rel="noreferrer">Live demo <span>↗</span></a><a href="https://github.com/Rohit529-react/nexus-support-chatbot" target="_blank" rel="noreferrer">Source code <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-icon icon-green">⌁</span><span class="project-type">MONITORING · ML</span></div>
-          <h3>Automatic Health Service</h3><p>A log monitoring dashboard with anomaly detection, alerting, and queue management.</p>
-          <div class="tag-row"><span>Python</span><span>Flask</span><span>Redis</span></div>
-          <div class="project-links"><a href="https://automatic-health-service.onrender.com" target="_blank" rel="noreferrer">Live demo <span>↗</span></a><a href="https://github.com/Rohit529-react/automatic-health-service" target="_blank" rel="noreferrer">Source code <span>↗</span></a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-icon icon-orange">⌕</span><span class="project-type">AI · SECURITY</span></div>
-          <h3>Sentinel Spam &amp; Phishing Detector</h3><p>Scans messages for spam signals, suspicious links, and social engineering patterns with explainable results.</p>
-          <div class="tag-row"><span>Python</span><span>FastAPI</span><span>scikit-learn</span></div>
-          <div class="project-links"><a href="https://github.com/Rohit529-react/sentinel-spam-phishing" target="_blank" rel="noreferrer">Source code <span>↗</span></a><span class="coming-soon">Live demo soon</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-icon icon-blue">▤</span><span class="project-type">AI · CAREER TOOLS</span></div>
-          <h3>Careerly Resume Analyzer</h3><p>A browser-based resume analyzer that extracts text and compares it with example job roles.</p>
-          <div class="tag-row"><span>React</span><span>Vite</span><span>JavaScript</span></div>
-          <div class="project-links"><a href="https://github.com/Rohit529-react/careerly-resume-analyzer" target="_blank" rel="noreferrer">Source code <span>↗</span></a></div>
-        </article>
+        <article class="project-card"><div class="project-art art-lilac"><small>PROJECT / 01</small><b>H</b><div class="art-lines"></div><span>AI / CAREER TECH</span></div><div class="project-body"><small>PROJECT 01</small><h3>HireLens AI</h3><p>An AI-powered resume analyzer concept that helps candidates review their resumes, identify skill gaps and improve alignment with a target role.</p><div class="chips"><span>React</span><span>Python</span><span>NLP</span></div><div class="project-links"><a href="https://careerly-resume-analyzer.onrender.com" target="_blank" rel="noreferrer">View live project ↗</a><a href="https://github.com/Rohit529-react/careerly-resume-analyzer" target="_blank" rel="noreferrer">Source code ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-blue"><small>PROJECT / 02</small><b>C</b><div class="art-lines"></div><span>AI / CONVERSATIONAL UI</span></div><div class="project-body"><small>PROJECT 02</small><h3>AI Customer Support Chatbot</h3><p>A conversational support experience designed to answer common questions, guide users and make help easier to access.</p><div class="chips"><span>React</span><span>Python</span><span>AI</span></div><div class="project-links"><a href="https://nexus-support-chatbot-1.onrender.com" target="_blank" rel="noreferrer">View live project ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-mint"><small>PROJECT / 03</small><b>₹</b><div class="art-lines"></div><span>FINTECH / MACHINE LEARNING</span></div><div class="project-body"><small>PROJECT 03</small><h3>Smart Expense &amp; Financial Prediction</h3><p>A finance dashboard concept for tracking expenses, understanding spending patterns and exploring data-driven predictions.</p><div class="chips"><span>React</span><span>Python</span><span>Machine Learning</span></div><div class="project-links"><span class="pending">Project link to be added</span></div></div></article>
+        <article class="project-card"><div class="project-art art-peach"><small>PROJECT / 04</small><b>盾</b><div class="art-lines"></div><span>AI / CYBERSECURITY</span></div><div class="project-body"><small>PROJECT 04</small><h3>AI Spam &amp; Phishing Detection</h3><p>A message-checking experience that applies machine-learning concepts to flag suspicious spam and phishing content.</p><div class="chips"><span>React</span><span>Python</span><span>ML</span></div><div class="project-links"><a href="https://sentinel-spam-phishing.onrender.com" target="_blank" rel="noreferrer">View live project ↗</a><a href="https://github.com/Rohit529-react/sentinel-spam-phishing" target="_blank" rel="noreferrer">Source code ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-gold"><small>PROJECT / 05</small><b>+</b><div class="art-lines"></div><span>MONITORING / ML</span></div><div class="project-body"><small>PROJECT 05</small><h3>Automatic Health Service</h3><p>A service and log monitoring dashboard with anomaly detection, alerting and queue management.</p><div class="chips"><span>Python</span><span>Flask</span><span>Redis</span></div><div class="project-links"><a href="https://automatic-health-service.onrender.com" target="_blank" rel="noreferrer">View live project ↗</a><a href="https://github.com/Rohit529-react/automatic-health-service" target="_blank" rel="noreferrer">Source code ↗</a></div></div></article>
       </div>
     </section>
-    <section class="about wrap" id="about">
-      <div class="about-badge">A little about me <span>✳</span></div>
-      <div><p class="eyebrow">ABOUT</p><h2>Learning by building,<br>one project at a time.</h2></div>
-      <p class="about-copy">I enjoy exploring AI, machine learning, and full-stack development. My projects focus on clear interfaces and useful features, from message safety checks to support workflows and service monitoring.</p>
-    </section>
+
+    <section class="contact section page-width" id="contact"><div class="section-label">04 / LET'S CONNECT</div><h2>Have an idea?<br><span>Let’s make it real.</span></h2><p>I'm open to internships, collaborations and opportunities to build useful things together.</p><a class="button primary" href="https://github.com/Rohit529-react" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></section>
   </main>
-  <footer class="footer wrap">
-    <a class="brand" href="#home"><span class="brand-mark">R</span><span>Rohit<span class="brand-dot">.</span></span></a>
-    <span>Designed and built with curiosity.</span>
-    <a href="https://github.com/Rohit529-react" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </footer>
+  <footer class="site-footer page-width"><a class="wordmark" href="#home"><span class="logo">R</span><span>rohit<span class="purple">.</span></span></a><span>Designed with care · Punjab, India</span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
